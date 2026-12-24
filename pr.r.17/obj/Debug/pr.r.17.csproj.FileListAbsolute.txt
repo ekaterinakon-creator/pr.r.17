@@ -1,0 +1,7 @@
+D:\simss\projectssss\pr.r.17\bin\Debug\pr.r.17.exe.config
+D:\simss\projectssss\pr.r.17\bin\Debug\pr.r.17.exe
+D:\simss\projectssss\pr.r.17\bin\Debug\pr.r.17.pdb
+D:\simss\projectssss\pr.r.17\obj\Debug\pr.r.17.csproj.AssemblyReference.cache
+D:\simss\projectssss\pr.r.17\obj\Debug\pr.r.17.csproj.CoreCompileInputs.cache
+D:\simss\projectssss\pr.r.17\obj\Debug\pr.r.17.exe
+D:\simss\projectssss\pr.r.17\obj\Debug\pr.r.17.pdb
